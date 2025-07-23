@@ -8,7 +8,7 @@
 	<true/>
 	<key>com.apple.security.application-groups</key>
 	<array>
-		<string>HOME_API_TODO_ADD_APP_GROUP</string>
+		<string>group.test.home.commissioning</string>
 	</array>
 	<key>com.apple.security.files.user-selected.read-only</key>
 	<true/>

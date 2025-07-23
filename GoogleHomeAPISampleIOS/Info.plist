@@ -18,12 +18,12 @@
 	<string>$(MARKETING_VERSION)</string>
 	<key>CFBundleVersion</key>
 	<string>$(CURRENT_PROJECT_VERSION)</string>
-	<key>GIDClientID</key>
-	<string>HOME_API_TODO_ADD_OAUTH_CLIENT_ID</string>
-	<key>GIDTeamID</key>
-	<string>HOME_API_TODO_ADD_APPLE_DEVELOPER_ID</string>
 	<key>Cloud Project Number</key>
-	<string>HOME_API_TODO_ADD_CLOUD_PROJECT_NUMBER</string>
+	<string>test-home-api-01a8f</string>
+	<key>GIDClientID</key>
+	<string>306838735537-a6vqo2m9bock0cal4rglr2gqheunuuv3.apps.googleusercontent.com</string>
+	<key>GIDTeamID</key>
+	<string>X629HW8R52</string>
 	<key>LSRequiresIPhoneOS</key>
 	<true/>
 	<key>NSBonjourServices</key>
