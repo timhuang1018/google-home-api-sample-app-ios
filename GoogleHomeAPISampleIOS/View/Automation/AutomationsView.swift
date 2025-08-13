@@ -28,14 +28,14 @@ struct AutomationsView: View {
       VStack {
         HStack {
           Text("Automation")
-            .font(.system(size: 14, weight: .bold, design: .default))
+            .applyTextStyle(.sectionHeader)
             .padding(.leading, 5)
           Spacer()
         }
         if automationList.automationsUIModels.isEmpty {
           Spacer()
           Text("Add an automation to get started.")
-            .font(.system(size: 14, weight: .bold, design: .default))
+            .applyTextStyle(.sectionHeader)
           Spacer()
         } else {
           List {

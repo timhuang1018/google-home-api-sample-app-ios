@@ -52,8 +52,8 @@ struct StructureView: View {
     TabView(selection: $selectedTab) {
       deviceGrid(structure: structure)
         .tabItem {
-          Label("Devices", image: "devices_other_symbol")
-            .font(.title)
+          Label("Devices", image: "devices_symbol")
+            .applyTextStyle(.title)
         }
         .tag(Tab.devices)
       AutomationsView()
@@ -108,7 +108,7 @@ struct StructureView: View {
     ScrollView {
       if self.viewModel.hasLoaded && self.viewModel.entries.isEmpty {
         Text("No devices in '\(structure.name)'")
-          .font(.caption)
+          .applyTextStyle(.caption)
           .padding()
       } else if self.viewModel.hasLoaded {
         LazyVGrid(columns: Self.columns) {
@@ -117,7 +117,7 @@ struct StructureView: View {
               // Devices
               if entry.deviceControls.isEmpty {
                 Text("No devices in this room")
-                  .font(.caption)
+                  .applyTextStyle(.caption)
                   .padding(.vertical)
               } else {
                 ForEach(entry.deviceControls, id: \.id) { deviceControl in
@@ -145,7 +145,7 @@ struct StructureView: View {
               HStack {
                 Text(entry.roomName)
                   .foregroundColor(Color("fontColor"))
-                  .font(.headline)
+                  .applyTextStyle(.subheadline)
                 Spacer()
               }
             }

@@ -65,7 +65,7 @@ struct AutomationView: View {
     Section("Info") {
       Text(viewModel.automationName)
         .foregroundColor(Color("fontColor"))
-        .font(.title)
+        .applyTextStyle(.title)
       Text(viewModel.automationDescription)
         .foregroundColor(Color("fontColor"))
     }.listRowSeparator(.hidden)

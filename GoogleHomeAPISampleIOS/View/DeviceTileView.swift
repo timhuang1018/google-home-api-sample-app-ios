@@ -73,11 +73,11 @@ struct DeviceTileView: View {
           Text(title)
             .lineLimit(2)
             .multilineTextAlignment(.leading)
-            .font(.subheadline)
+            .applyTextStyle(.subheadline)
           Text(status)
             .lineLimit(2)
             .multilineTextAlignment(.leading)
-            .font(.subheadline)
+            .applyTextStyle(.subheadline)
           if let error {
             Text(error)
               .foregroundColor(.red)

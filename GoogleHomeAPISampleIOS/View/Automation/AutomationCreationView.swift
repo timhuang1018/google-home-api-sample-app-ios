@@ -61,7 +61,7 @@ struct AutomationCreationView: View {
     Section {
       Text(viewModel.automationModel.name)
       Text(viewModel.automationModel.description)
-        .font(.system(size: 12, weight: .regular, design: .default))
+        .applyTextStyle(.body)
     }
     .listRowSeparator(.hidden)
   }

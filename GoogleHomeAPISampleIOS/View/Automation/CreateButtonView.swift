@@ -35,7 +35,7 @@ struct CreateButtonView: View {
             if !text2.isEmpty {
                 Text(text2)
                   .frame(maxWidth: .infinity, alignment: .leading)
-                  .font(.footnote)
+                  .applyTextStyle(.footnote)
                   .lineLimit(1)
                   .truncationMode(.tail)
                   .foregroundColor(Color("fontColor"))
