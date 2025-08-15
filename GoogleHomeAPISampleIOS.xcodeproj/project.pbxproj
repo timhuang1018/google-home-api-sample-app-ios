@@ -8,6 +8,7 @@
 
 /* Begin PBXBuildFile section */
 		2217024A2E3217310065B34B /* AppTextStyle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 221702492E3217310065B34B /* AppTextStyle.swift */; };
+		2217024B2E3217320065B34B /* AppSpacing.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2217024C2E3217320065B34B /* AppSpacing.swift */; };
 		222FC0E12E17BB5500C91945 /* GoogleHomeSDK.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 222FC0E02E17BB5500C91945 /* GoogleHomeSDK.xcframework */; };
 		222FC0E32E17BB5E00C91945 /* GoogleHomeTypes.xcframework in Frameworks */ = {isa = PBXBuildFile; fileRef = 222FC0E22E17BB5E00C91945 /* GoogleHomeTypes.xcframework */; };
 		9C54B8D52E1B9DCC008DE522 /* DropdownControl.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C54B8D42E1B9DC7008DE522 /* DropdownControl.swift */; };
@@ -126,6 +127,7 @@
 
 /* Begin PBXFileReference section */
 		221702492E3217310065B34B /* AppTextStyle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTextStyle.swift; sourceTree = "<group>"; };
+		2217024C2E3217320065B34B /* AppSpacing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppSpacing.swift; sourceTree = "<group>"; };
 		222FC0E02E17BB5500C91945 /* GoogleHomeSDK.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleHomeSDK.xcframework; sourceTree = "<group>"; };
 		222FC0E22E17BB5E00C91945 /* GoogleHomeTypes.xcframework */ = {isa = PBXFileReference; expectedSignature = "AppleDeveloperProgram:EQHXZ8M8AV:Google LLC"; lastKnownFileType = wrapper.xcframework; path = GoogleHomeTypes.xcframework; sourceTree = "<group>"; };
 		9C54B8D42E1B9DC7008DE522 /* DropdownControl.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DropdownControl.swift; sourceTree = "<group>"; };
@@ -343,6 +345,7 @@
 			isa = PBXGroup;
 			children = (
 				221702492E3217310065B34B /* AppTextStyle.swift */,
+				2217024C2E3217320065B34B /* AppSpacing.swift */,
 				E6E3CB472CC07E7200E99423 /* CGFloat+UX.swift */,
 				E6E3CB482CC07E7200E99423 /* Color+UX.swift */,
 				E6E3CB492CC07E7200E99423 /* ColorPalette.swift */,
@@ -594,6 +597,7 @@
 				9DD537A42D91461D00452815 /* CreateToggleButtonView.swift in Sources */,
 				E6E3CB722CC07E7200E99423 /* GoogleHomeAPISampleIOS.swift in Sources */,
 				2217024A2E3217310065B34B /* AppTextStyle.swift in Sources */,
+				2217024B2E3217320065B34B /* AppSpacing.swift in Sources */,
 				E6E3CB772CC07E7200E99423 /* DeviceTileView.swift in Sources */,
 				E6E3CB802CC07E7200E99423 /* GenericDeviceControl.swift in Sources */,
 				9D47493B2D548418006A54F4 /* AutomationUIDataModel.swift in Sources */,

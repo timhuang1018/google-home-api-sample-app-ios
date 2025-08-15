@@ -45,7 +45,7 @@ struct ActionCandidateDetailView: View {
       }
       .listStyle(.inset)
       .listRowSeparator(.hidden)
-      .padding(.top, 20)
+      .padding(.top, .lg)
     }
     .sheet(item: $selectedEntryForSheet) { currentEntry in
       AnyView(self.constraintSheet(for: currentEntry))
@@ -56,7 +56,7 @@ struct ActionCandidateDetailView: View {
   private func deviceInfoSection(selectedActionDevice: CandidatesViewModel.DeviceEntry) -> some View {
     Section("Device") {
       CreateButtonView(imageName: selectedActionDevice.iconName, text1: selectedActionDevice.device.name, text2: "") {}
-      .padding(.bottom, 8)
+      .padding(.bottom, .sm)
     }.listRowSeparator(.hidden)
   }
 
@@ -68,7 +68,7 @@ struct ActionCandidateDetailView: View {
         CreateButtonView(imageName: entry.iconName, text1: entry.description, text2: "") {
           selectedEntryForSheet = entry
         }
-        .padding(.bottom, 8)
+        .padding(.bottom, .sm)
       }
       .listRowSeparator(.hidden)
     }
@@ -91,7 +91,7 @@ struct ActionCandidateDetailView: View {
         HStack {
           Text(entry.description).foregroundColor(Color("fontColor"))
           Spacer()
-        }.padding(.horizontal, 50)
+        }.padding(.horizontal, .xl)
         Spacer()
         CreateToggleButtonView(isOn: $toggleValue, leftText: "On", rightText: "Off")
         Spacer()
@@ -128,8 +128,8 @@ struct ActionCandidateDetailView: View {
           .background(Color.blue)
           .foregroundColor(.white)
           .cornerRadius(Dimensions.cornerRadius)
-          .padding(.bottom, 20)
-          .padding(.trailing, 10)
+          .padding(.bottom, .lg)
+          .padding(.trailing, .smd)
       }
       .alignmentGuide(.bottom) { $0[.bottom] }
       .background(Color.clear)

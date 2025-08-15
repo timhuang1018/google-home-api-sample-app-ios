@@ -39,7 +39,7 @@ struct AutomationCreationView: View {
       }
       .listStyle(.inset)
       .listRowSeparator(.hidden)
-      .padding(.top, 20)
+      .padding(.top, .lg)
 
       saveButtonView()
     }
@@ -104,8 +104,8 @@ struct AutomationCreationView: View {
           .background(Color.blue)
           .foregroundColor(.white)
           .cornerRadius(Dimensions.cornerRadius)
-          .padding(.bottom, 20)
-          .padding(.trailing, 10)
+          .padding(.bottom, .lg)
+          .padding(.trailing, .smd)
       }
       .alignmentGuide(.bottom) { $0[.bottom] }
       .background(Color.clear)

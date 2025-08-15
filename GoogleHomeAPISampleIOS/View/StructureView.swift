@@ -147,6 +147,21 @@ struct StructureView: View {
                   .foregroundColor(Color("fontColor"))
                   .applyTextStyle(.subheadline)
                 Spacer()
+                Button {
+                  self.viewModel.roomToBeRenamed = entry.room
+                  self.viewModel.showRoomNameInput = true
+                } label: {
+                  Image(systemName: "rectangle.and.pencil.and.ellipsis")
+                    .padding(.xxs)
+                }
+                if entry.deviceControls.isEmpty {
+                  Button(role: .destructive) {
+                    self.viewModel.roomIDToBeDeleted = entry.roomID
+                  } label: {
+                    Image(systemName: "trash")
+                      .padding(.xxs)
+                  }
+                }
               }
             }
           }

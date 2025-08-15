@@ -29,7 +29,7 @@ struct AutomationsView: View {
         HStack {
           Text("Automation")
             .applyTextStyle(.sectionHeader)
-            .padding(.leading, 5)
+            .padding(.leading, .xs)
           Spacer()
         }
         if automationList.automationsUIModels.isEmpty {
@@ -65,7 +65,7 @@ struct AutomationsView: View {
                   }
                 }
               )
-              .padding(.bottom, 8)
+              .padding(.bottom, .sm)
             }
             .listRowInsets(EdgeInsets())
             .listRowSeparator(.hidden)
